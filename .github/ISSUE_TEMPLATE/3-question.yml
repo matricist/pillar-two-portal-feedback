@@ -1,0 +1,15 @@
+name: 문의·제안 / Question or suggestion
+description: 사용법 문의나 기능 제안 / How to use something, or an idea
+title: "[문의] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **이슈는 공개됩니다. 실제 회사 자료는 올리지 마세요.** / Issues are public — no real company data.
+  - type: textarea
+    id: q
+    attributes:
+      label: 내용 / Details
+    validations:
+      required: true

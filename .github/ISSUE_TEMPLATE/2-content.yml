@@ -1,0 +1,25 @@
+name: 내용 정정 / Content correction
+description: 관할 정보, 기한, 가이드 설명, 조문 레퍼런스가 틀렸거나 낡았습니다. / A rule, deadline, guide statement or reference is wrong or outdated.
+title: "[정정] "
+labels: ["content"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: 어느 항목인가요? / Which item?
+      description: 관할과 항목(예 — 헝가리 QDMTT 신고기한), 가이드 항목 코드(예 — GIR2013), 조문 번호 / Jurisdiction and field, guide code, or article
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: 무엇이 맞나요? / What is correct?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: 근거 / Source
+      description: 법령 조문, 과세당국 페이지, OECD 문서의 문단 번호나 링크. 근거가 있어야 반영할 수 있습니다. / Statute article, tax-authority page, or OECD paragraph with a link. Corrections need a source.
+    validations:
+      required: true
