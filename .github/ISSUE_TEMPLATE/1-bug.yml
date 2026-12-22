@@ -21,7 +21,6 @@ body:
       label: 어디서 / Area
       options:
         - 위키 / Wiki
-        - 계산기 / Calculators
         - 검색 / Search
         - 기타 / Other
     validations:
